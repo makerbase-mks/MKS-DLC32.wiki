@@ -1,4 +1,3 @@
-# Firmware
 There are several compiled firmwares that can be downloaded here:  
 [For Laser, normal machine](https://github.com/makerbase-mks/MKS-DLC32/tree/main/firmware/Laser/Normal)  
 [For Laser, CoreXY machine](https://github.com/makerbase-mks/MKS-DLC32/tree/main/firmware/Laser/CoreXY)  
