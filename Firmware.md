@@ -13,7 +13,7 @@ The firmware of MKS DLC32 has been burned with laser normal machine before leavi
 
 # Method of upload Firmware
 You can either use the "MKS ESP32 Download Tool" or "Flash Download Tools" upload firmware of MKS DLC32.
-## MKS ESP32 Download Tool
+## MKS ESP32 Download Tool(Recommended)
 MKS ESP32 Download Tool is specially developed by MKS to simplify the uploading operation. It is recommended to use. For detailed usage, please refer to:https://github.com/makerbase-mks/MKS-DLC32/blob/main/doc/DLC32%20Firmware%20Programming%20Instructions.pdf
 
 ## Flash Download Tools
