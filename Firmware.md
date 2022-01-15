@@ -9,7 +9,7 @@ There are several compiled firmwares that can be downloaded here:
 [For TS24, CNC, normal machine](https://github.com/makerbase-mks/MKS-DLC32/tree/main/firmware/TS24/CNC/Normal)  
 
 Please note what is your board version and choose the correct one.  
-The firmware of MKS DLC32 has been burned with laser normal machine before leaving the factory. If you need to update the firmware, you can follow the update instructions [here](https://github.com/makerbase-mks/MKS-DLC32/tree/main/firmware#method-of-upload-firmware).
+The firmware of MKS DLC32 has been burned with laser normal machine before leaving the factory. You can also update the firmware yourself.
 
 # Method of upload Firmware
 You can either use the "MKS ESP32 Download Tool" or "Flash Download Tools" upload firmware of MKS DLC32.
