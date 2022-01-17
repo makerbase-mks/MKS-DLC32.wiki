@@ -13,4 +13,4 @@
 * But the APP cannot upload the NC file
 ## The solution
 * If you are connected to 5G WiFi, this may cause the APP to fail to upload files, so please do not connect to 5G WiFi
-* Make sure the LAN signal is good enough that you don't do anything offline while uploading files. Currently, offline interaction with your APP is not supported
+* Make sure the LAN signal is good enough that you don't do anything offline while uploading files. Currently, interactive operations are not supported.
