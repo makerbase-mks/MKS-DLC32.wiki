@@ -115,3 +115,9 @@ For the commands of $2/$3/$23, the detailed parameters can be refer to:
 | X-  Y+  Z- | 5          |
 | X+  Y-  Z- | 6          |
 | X-  Y-  Z- | 7          |
+
+
+# Supplementary note:
+* About CNC Firmware Z-Homing
+Turn this on:  $Homing/Cycle1=Z
+Turn this off:  $Homing/Cycle1=0
