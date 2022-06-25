@@ -119,5 +119,5 @@ For the commands of $2/$3/$23, the detailed parameters can be refer to:
 
 # Supplementary note:
 * About CNC Firmware Z-Homing
-  *  The command to turn on this feature:  $Homing/Cycle1=Z
+  *  The command to turn on this feature:  ($Homing/Cycle1=Z)or($Homing/Cycle0=Z;$Homing/Cycle1=XY)
   *  The command to turn off this feature:  $Homing/Cycle1=0
