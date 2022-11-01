@@ -11,6 +11,9 @@ There are several compiled firmwares that can be downloaded here:
 Please note what is your board version and choose the correct one.  
 The firmware of MKS DLC32 has been burned with laser normal machine before leaving the factory. You can also update the firmware yourself.
 
+# Source Code
+ https://github.com/makerbase-mks/MKS-DLC32-FIRMWARE
+ 
 # Method of upload Firmware
 You can either use the "MKS ESP32 Download Tool" or "Flash Download Tools" upload firmware of MKS DLC32.
 ## MKS ESP32 Download Tool(Recommended)
